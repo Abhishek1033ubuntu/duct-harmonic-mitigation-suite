@@ -128,7 +128,7 @@ This repository was developed through an iterative **Human-in-the-Loop** workflo
 * **Lead Author / Principal Investigator:** Abhishek Singh | UIDAI: 9414 9122 9013 (Madhya Pradesh, India)  
 * **Academic Background:** B.E./B.Tech in Electronics & Telecommunication Engineering; PGDM/MBA in Marketing; D.Pharma.
 * **Domain Disclaimer:** This work does **not** represent a formal specialization or licensed practice in Mechanical Engineering. All SPL, grazing-flow impedance, alloy, and cost parameters are simulation proxies requiring independent mechanical-engineering review, site thermocouple/gauge logs, and commissioning verification prior to fabrication.
-* **Copyright:** Copyright (c) 2026 Abhishek Singh
+* **Copyright:** Copyright (c) 2026 Abhishek Singh | UIDAI: 9414 9122 9013  
 * **License:** MIT License (see `LICENSE`)
 * **ORCID:** [https://orcid.org/0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X)
 * **GitHub:** [https://github.com/Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)

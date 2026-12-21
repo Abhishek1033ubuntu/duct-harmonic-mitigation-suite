@@ -56,6 +56,10 @@ Evaluated at `295 °C` nominal (`340 °C` transient spike), `2800 RPM`, `9` blad
 
 ---
 
+### System Architecture Comparison (Unmitigated vs. Mitigated) ![Unmitigated vs. Mitigated Industrial Duct System](figures/system_comparison_diagram.png)
+
+---
+
 ## 4. Seeded Industrial Validation Case #2: ID Kiln/Furnace Exhaust Fan Duct
 
 To test portability, the framework was seeded with representative industrial Induced-Draft (ID) fan parameters *(approximations clearly marked pending plant logs)*:

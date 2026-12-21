@@ -1,0 +1,100 @@
+{
+  "project": "Ducted Industrial Acoustic & Vibration Mitigation",
+  "operating_envelope": {
+    "rpm": 2800,
+    "blades": 9,
+    "bpf_1x_hz": 420.0,
+    "gas_temp_nominal_c": 295.0,
+    "gas_temp_transient_max_c": 340.0,
+    "sound_speed_mps_seeded": 477.8,
+    "duct_length_m": 24.0,
+    "cross_section_m": [
+      1.0,
+      0.8
+    ],
+    "nominal_wall_mm": 2.5,
+    "min_wall_gate_mm": 2.2
+  },
+  "cost_summary_normalized": {
+    "bare_duct_anchor": 250.0,
+    "upgrade_cost_opt_b": 39.25,
+    "upgrade_pct_opt_b": 15.7,
+    "total_multiple_opt_b": 1.16,
+    "total_multiple_opt_a_fallback": 1.18
+  },
+  "stations": [
+    {
+      "x_from_blower_m": 0.0,
+      "zone_id": "Z0_SOURCE_FLANGE",
+      "sku_id": "ISO_SMA_HYBRID",
+      "station_check": "CLEAR",
+      "thermal_alert": "NOMINAL_MARGIN",
+      "temp_margin_c": 25.0,
+      "standard_baseline": "Elastomer / Fe-SMA compliant flange mount",
+      "modular_sku": "ISO-1000x800-A (1x)",
+      "consultant_custom_alloy": "Pre-strained Fe-Mn-Si-Cr isolator + HT elastomer",
+      "est_upgrade_cost": 5.0
+    },
+    {
+      "x_from_blower_m": 6.0,
+      "zone_id": "Z1_PANEL_MID",
+      "sku_id": "SMA_RIB_CLD",
+      "station_check": "CLEAR",
+      "thermal_alert": "NOMINAL_MARGIN",
+      "temp_margin_c": 25.0,
+      "standard_baseline": "Fe-SMA/CLD stiffener ribs across 1.00 m span",
+      "modular_sku": "RIB-CLD-1000 (1x kit)",
+      "consultant_custom_alloy": "Tuned Fe-SMA transformation band + high-Tg shear layer",
+      "est_upgrade_cost": 7.0
+    },
+    {
+      "x_from_blower_m": 9.0,
+      "zone_id": "Z3_BRANCH_TEE",
+      "sku_id": "STUB_MPP_LINER",
+      "station_check": "CLEAR",
+      "thermal_alert": "NOMINAL_MARGIN",
+      "temp_margin_c": 55.0,
+      "standard_baseline": "Telescoping stub (284.4 mm @ 295 C) + MPP liner",
+      "modular_sku": "STUB-TEL-285 + MPP-CAS-01",
+      "consultant_custom_alloy": "316L/321 austenitic trim collar + custom perforation MPP",
+      "est_upgrade_cost": 8.0
+    },
+    {
+      "x_from_blower_m": 12.0,
+      "zone_id": "Z4_FLANGE_BOLTS",
+      "sku_id": "SMA_WASHER_SET",
+      "station_check": "CLEAR",
+      "thermal_alert": "WATCH_TRANSIENT",
+      "temp_margin_c": 5.0,
+      "standard_baseline": "Damped washers + compliance sleeves (corner bolts)",
+      "modular_sku": "WSH-SMA-M16 (corner set)",
+      "consultant_custom_alloy": "Creep-resistant studs + Ni-Cr-Fe Belleville stack",
+      "est_upgrade_cost": 6.0
+    },
+    {
+      "x_from_blower_m": 12.6,
+      "zone_id": "FD_STATION_1",
+      "sku_id": "FD_MPP_SPOOL",
+      "station_check": "CLEAR",
+      "thermal_alert": "NOMINAL_MARGIN",
+      "temp_margin_c": 105.0,
+      "standard_baseline": "Inline perforated spool (+0.6 m offset past Z4)",
+      "modular_sku": "FD-SPOOL-600 (1x)",
+      "consultant_custom_alloy": "Duplex/ferritic-austenitic liner drum matched to gas gamma",
+      "est_upgrade_cost": 3.0
+    },
+    {
+      "x_from_blower_m": 18.0,
+      "zone_id": "Z5_ELBOW_SEAM",
+      "sku_id": "Z5_DETUNE_TRIM",
+      "fallback_sku_id": "NI_SPACER_HT",
+      "station_check": "CLEAR",
+      "thermal_alert": "WATCH_TRANSIENT",
+      "temp_margin_c": 5.0,
+      "standard_baseline": "Vane/lip detune + thermal trim (Opt B)",
+      "modular_sku": "ELB-TRIM-OPTB (fallback: NI-SPCR-HT)",
+      "consultant_custom_alloy": "Ni-Cr-Mo / Ni-Fe-Cr superalloy seam & turning vanes",
+      "est_upgrade_cost": 10.25
+    }
+  ]
+}

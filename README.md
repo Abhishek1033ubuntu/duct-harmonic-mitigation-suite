@@ -5,7 +5,9 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
 [![AI Assisted](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4?logo=google&logoColor=white)](#ai-collaboration--human-in-the-loop-methodology)
-[![Status](https://img.shields.io/badge/Status-Simulation%20PoC%20%7C%20Pre--Commissioning-orange.svg)](#scope--author-note)
+[![Status](https://img.shields.io/badge/Status-Simulation%20PoC%20%7C%20Pre--Commissioning-orange.svg)](#scope--author-note)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25490136-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25490136)  
+
 
 **Deterministic, modular multi-gate framework for mitigating Blade Passing Frequency (BPF) harmonics (`1×`, `2×`, `3×`), low-frequency panel bending, and high-cycle fatigue (HCF) risks in industrial ducted air/gas handling systems.**
 
